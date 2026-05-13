@@ -1,0 +1,11 @@
+C:\Users\vrube\source\repos\grafika\GRAFIKA SPRAVNA\Grafika\bin\Debug\Grafika.exe.config
+C:\Users\vrube\source\repos\grafika\GRAFIKA SPRAVNA\Grafika\bin\Debug\Grafika.exe
+C:\Users\vrube\source\repos\grafika\GRAFIKA SPRAVNA\Grafika\bin\Debug\Grafika.pdb
+C:\Users\vrube\source\repos\grafika\GRAFIKA SPRAVNA\Grafika\obj\Debug\Grafika.csproj.AssemblyReference.cache
+C:\Users\vrube\source\repos\grafika\GRAFIKA SPRAVNA\Grafika\obj\Debug\Grafika.Form1.resources
+C:\Users\vrube\source\repos\grafika\GRAFIKA SPRAVNA\Grafika\obj\Debug\Grafika.Properties.Resources.resources
+C:\Users\vrube\source\repos\grafika\GRAFIKA SPRAVNA\Grafika\obj\Debug\Grafika.csproj.GenerateResource.cache
+C:\Users\vrube\source\repos\grafika\GRAFIKA SPRAVNA\Grafika\obj\Debug\Grafika.csproj.CoreCompileInputs.cache
+C:\Users\vrube\source\repos\grafika\GRAFIKA SPRAVNA\Grafika\obj\Debug\Grafika.exe
+C:\Users\vrube\source\repos\grafika\GRAFIKA SPRAVNA\Grafika\obj\Debug\Grafika.pdb
+C:\Users\vrube\source\repos\grafika\GRAFIKA SPRAVNA\Grafika\obj\Debug\Grafika.exe.config
